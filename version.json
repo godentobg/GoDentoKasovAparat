@@ -1,7 +1,7 @@
 {
     "versionName": "2026.12.15.1239",
     "versionCode": 202612151239,
-    "url": "https://raw.githubusercontent.com/godentobg/GoDentoKasovAparat/v2026.12.15.1239/GoDentoKasovAparat.exe",
+    "url": "https://raw.githubusercontent.com/godentobg/GoDentoKasovAparat/dea3c63f4617aebbf023745d0704c5e37d30b456/GoDentoKasovAparat.exe",
     "sha256": "4bce7de69ba88f935f3fd887ca7c2db343af1c6beaf0171ee43981cfdd5694a8",
     "notes": "2026.12.15.1239 — Копие на определен бон от КЛЕН на хартия („Копие на бон“ и „Сторно от бон“); раздел „Сторно от бон“ (целият бон, лекарят вместо пациента, картата се връща в брой); „COM портове“ показва само касите на този компютър; колелцето на мишката върти полето под мишката; второто пускане показва вече работещата програма; касите Датекс (DP-25MX, DP-150)."
 }

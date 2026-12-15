@@ -6,8 +6,8 @@ GODENTO - програмата за касовите апарати (GoDentoKaso
 ## Изтегляне
 
 - **Последната версия:** https://github.com/godentobg/GoDentoKasovAparat/raw/main/GoDentoKasovAparat.exe
-- Определена версия: `https://raw.githubusercontent.com/godentobg/GoDentoKasovAparat/v<версия>/GoDentoKasovAparat.exe`
-  (всяка версия е таг - списъкът: https://github.com/godentobg/GoDentoKasovAparat/tags)
+- По-стари версии: в историята на файла - https://github.com/godentobg/GoDentoKasovAparat/commits/main/GoDentoKasovAparat.exe
+  (`version.json` сочи точно файла на последната версия по номера на записа).
 
 Един файл - `GoDentoKasovAparat.exe` (Windows, 64 бита). Не иска инсталиране и нищо друго до себе си:
 `GoDentoKasovAparat.ini` и папката `Logove` програмата си ги прави сама до EXE-то.
@@ -24,4 +24,4 @@ certutil -hashfile GoDentoKasovAparat.exe SHA256
 
 ## Какво има тук
 
-Само готовото `GoDentoKasovAparat.exe` (последната версия; старите са в таговете) и `version.json`. Кодът не е тук.
+Само готовото `GoDentoKasovAparat.exe` (последната версия; старите са в историята) и `version.json`. Кодът не е тук.
