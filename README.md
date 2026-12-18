@@ -20,7 +20,7 @@ GODENTO - програмата за касовите апарати (GoDentoKaso
 certutil -hashfile GoDentoKasovAparat.exe SHA256
 ```
 
-Сегашната версия: **2026.12.16.1814**, SHA-256 `4cbeb586cff7006358ed6d162fbc41a2147a794b2c1ee6ead0cac36be25b301d`.
+Сегашната версия: **2026.12.18.1029**, SHA-256 `9ca10231e084d3ef32dc8b829ef7f8901c37c98b7cdd365d8cc86ab142a9aa3d`.
 
 ## Какво има тук
 
